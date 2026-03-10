@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-03-10T14:36:58.171163",
+  "project": "Bioinspired Lattice Studio",
+  "version": "1.0.0",
+  "statistics": {
+    "total_models": 24,
+    "successful": 19,
+    "failed": 5
+  },
+  "categories": {
+    "tpms_basic": {
+      "total": 9,
+      "successful": 9,
+      "failed": 0,
+      "models": [
+        {
+          "name": "gyroid_thin",
+          "type": "TPMS",
+          "surface_type": "gyroid",
+          "offset": 0.3,
+          "vertices": 34842,
+          "faces": 67684,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "gyroid_medium",
+          "type": "TPMS",
+          "surface_type": "gyroid",
+          "offset": 0.5,
+          "vertices": 34842,
+          "faces": 67684,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "gyroid_thick",
+          "type": "TPMS",
+          "surface_type": "gyroid",
+          "offset": 0.8,
+          "vertices": 34842,
+          "faces": 67684,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "schwarzP_thin",
+          "type": "TPMS",
+          "surface_type": "schwarzP",
+          "offset": 0.3,
+          "vertices": 27072,
+          "faces": 52768,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "schwarzP_medium",
+          "type": "TPMS",
+          "surface_type": "schwarzP",
+          "offset": 0.5,
+          "vertices": 27072,
+          "faces": 52768,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "schwarzD_medium",
+          "type": "TPMS",
+          "surface_type": "schwarzD",
+          "offset": 0.5,
+          "vertices": 43086,
+          "faces": 83580,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "neovius_medium",
+          "type": "TPMS",
+          "surface_type": "neovius",
+          "offset": 0.4,
+          "vertices": 35424,
+          "faces": 69208,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "iwp_medium",
+          "type": "TPMS",
+          "surface_type": "schoenIWP",
+          "offset": 0.5,
+          "vertices": 36672,
+          "faces": 71544,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        },
+        {
+          "name": "lidinoid_medium",
+          "type": "TPMS",
+          "surface_type": "lidinoid",
+          "offset": 0.5,
+          "vertices": 58518,
+          "faces": 114556,
+          "is_manifold": true,
+          "is_watertight": false,
+          "success": true
+        }
+      ]
+    },
+    "tpms_gradient": {
+      "total": 4,
+      "successful": 4,
+      "failed": 0,
+      "models": [
+        {
+          "name": "gyroid_linear_z",
+          "type": "TPMS_Gradient",
+          "surface_type": "gyroid",
+          "gradient_type": "linear",
+          "vertices": 34842,
+          "faces": 67684,
+          "success": true
+        },
+        {
+          "name": "gyroid_linear_x",
+          "type": "TPMS_Gradient",
+          "surface_type": "gyroid",
+          "gradient_type": "linear",
+          "vertices": 34842,
+          "faces": 67684,
+          "success": true
+        },
+        {
+          "name": "gyroid_radial",
+          "type": "TPMS_Gradient",
+          "surface_type": "gyroid",
+          "gradient_type": "radial",
+          "vertices": 34842,
+          "faces": 67684,
+          "success": true
+        },
+        {
+          "name": "schwarzP_linear",
+          "type": "TPMS_Gradient",
+          "surface_type": "schwarzP",
+          "gradient_type": "linear",
+          "vertices": 27072,
+          "faces": 52768,
+          "success": true
+        }
+      ]
+    },
+    "strut_lattices": {
+      "total": 4,
+      "successful": 0,
+      "failed": 4,
+      "models": [
+        {
+          "name": "bcc_small",
+          "type": "StrutLattice",
+          "success": false,
+          "error": "'vertices'"
+        },
+        {
+          "name": "bcc_medium",
+          "type": "StrutLattice",
+          "success": false,
+          "error": "'vertices'"
+        },
+        {
+          "name": "fcc_small",
+          "type": "StrutLattice",
+          "success": false,
+          "error": "'vertices'"
+        },
+        {
+          "name": "octet_small",
+          "type": "StrutLattice",
+          "success": false,
+          "error": "'vertices'"
+        }
+      ]
+    },
+    "bio_structures": {
+      "total": 7,
+      "successful": 6,
+      "failed": 1,
+      "models": [
+        {
+          "name": "trabecular_01",
+          "type": "BioStructure",
+          "success": false,
+          "error": "'faces'"
+        },
+        {
+          "name": "nacre_01",
+          "type": "BioStructure",
+          "structure_type": "layered_nacre",
+          "scale": 1.0,
+          "vertices": 64000,
+          "faces": 48000,
+          "success": true
+        },
+        {
+          "name": "nacre_thick",
+          "type": "BioStructure",
+          "structure_type": "layered_nacre",
+          "scale": 1.5,
+          "vertices": 64000,
+          "faces": 48000,
+          "success": true
+        },
+        {
+          "name": "bone_01",
+          "type": "BioStructure",
+          "structure_type": "hybrid_bone",
+          "scale": 1.0,
+          "vertices": 960,
+          "faces": 912,
+          "success": true
+        },
+        {
+          "name": "bone_large",
+          "type": "BioStructure",
+          "structure_type": "hybrid_bone",
+          "scale": 1.5,
+          "vertices": 960,
+          "faces": 912,
+          "success": true
+        },
+        {
+          "name": "dna_01",
+          "type": "BioStructure",
+          "structure_type": "helical_dna",
+          "scale": 1.0,
+          "vertices": 1920,
+          "faces": 0,
+          "success": true
+        },
+        {
+          "name": "dna_long",
+          "type": "BioStructure",
+          "structure_type": "helical_dna",
+          "scale": 1.5,
+          "vertices": 1920,
+          "faces": 0,
+          "success": true
+        }
+      ]
+    }
+  }
+}

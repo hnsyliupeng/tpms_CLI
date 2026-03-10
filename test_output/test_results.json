@@ -1,0 +1,259 @@
+{
+  "timestamp": "2026-03-10T13:55:34.542448",
+  "duration": 11.26675271987915,
+  "total": 22,
+  "passed": 13,
+  "failed": 9,
+  "results": {
+    "tpms": [
+      {
+        "type": "gyroid",
+        "vertices": 24162,
+        "faces": 46660,
+        "success": true
+      },
+      {
+        "type": "schwarzP",
+        "vertices": 18576,
+        "faces": 36064,
+        "success": true
+      },
+      {
+        "type": "schwarzD",
+        "vertices": 29974,
+        "faces": 57836,
+        "success": true
+      }
+    ],
+    "strut_lattices": [
+      {
+        "type": "bcc",
+        "nodes": 35,
+        "struts": 8,
+        "success": true
+      },
+      {
+        "type": "fcc",
+        "nodes": 51,
+        "struts": 48,
+        "success": true
+      },
+      {
+        "type": "octet",
+        "nodes": 35,
+        "struts": 8,
+        "success": true
+      }
+    ],
+    "bio_structures": [
+      {
+        "type": "cellular_trabecular",
+        "vertices": 5600,
+        "success": true
+      },
+      {
+        "type": "layered_nacre",
+        "vertices": 64000,
+        "success": true
+      },
+      {
+        "type": "hybrid_bone",
+        "vertices": 960,
+        "success": true
+      }
+    ],
+    "validation": {
+      "success": true
+    },
+    "export": {
+      "stl": true,
+      "obj": true,
+      "json": true
+    },
+    "demo_models": [
+      {
+        "type": "TPMS",
+        "surface_type": "gyroid",
+        "cell_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "repeat_cell": [
+          2,
+          2,
+          2
+        ],
+        "resolution": 25,
+        "offset": 0.3,
+        "phase_shift": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "part": "sheet",
+        "coordinate_system": "cartesian",
+        "name": "gyroid_01",
+        "vertices": 24162,
+        "faces": 46660
+      },
+      {
+        "type": "TPMS",
+        "surface_type": "gyroid",
+        "cell_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "repeat_cell": [
+          2,
+          2,
+          2
+        ],
+        "resolution": 25,
+        "offset": 0.6,
+        "phase_shift": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "part": "sheet",
+        "coordinate_system": "cartesian",
+        "name": "gyroid_02",
+        "vertices": 24162,
+        "faces": 46660
+      },
+      {
+        "type": "TPMS",
+        "surface_type": "schwarzP",
+        "cell_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "repeat_cell": [
+          2,
+          2,
+          2
+        ],
+        "resolution": 25,
+        "offset": 0.4,
+        "phase_shift": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "part": "sheet",
+        "coordinate_system": "cartesian",
+        "name": "schwarzP_01",
+        "vertices": 18576,
+        "faces": 36064
+      },
+      {
+        "type": "TPMS",
+        "surface_type": "schwarzD",
+        "cell_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "repeat_cell": [
+          2,
+          2,
+          2
+        ],
+        "resolution": 25,
+        "offset": 0.5,
+        "phase_shift": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "part": "sheet",
+        "coordinate_system": "cartesian",
+        "name": "schwarzD_01",
+        "vertices": 29974,
+        "faces": 57836
+      },
+      {
+        "type": "TPMS",
+        "surface_type": "neovius",
+        "cell_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "repeat_cell": [
+          2,
+          2,
+          2
+        ],
+        "resolution": 25,
+        "offset": 0.4,
+        "phase_shift": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "part": "sheet",
+        "coordinate_system": "cartesian",
+        "name": "neovius_01",
+        "vertices": 24720,
+        "faces": 48088
+      },
+      {
+        "type": "TPMS",
+        "surface_type": "schoenIWP",
+        "cell_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "repeat_cell": [
+          2,
+          2,
+          2
+        ],
+        "resolution": 25,
+        "offset": 0.5,
+        "phase_shift": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "part": "sheet",
+        "coordinate_system": "cartesian",
+        "name": "iwp_01",
+        "vertices": 25632,
+        "faces": 49848
+      },
+      {
+        "type": "BioStructure",
+        "structure_type": "layered_nacre",
+        "scale": 1.0,
+        "resolution": 20,
+        "name": "nacre_01",
+        "vertices": 64000,
+        "faces": 48000
+      },
+      {
+        "type": "BioStructure",
+        "structure_type": "hybrid_bone",
+        "scale": 1.0,
+        "resolution": 20,
+        "name": "bone_01",
+        "vertices": 960,
+        "faces": 912
+      },
+      {
+        "type": "BioStructure",
+        "structure_type": "helical_dna",
+        "scale": 1.0,
+        "resolution": 20,
+        "name": "dna_01",
+        "vertices": 1920,
+        "faces": 0
+      }
+    ]
+  }
+}
